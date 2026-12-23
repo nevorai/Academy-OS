@@ -86,7 +86,7 @@ function TenantDetail() {
   });
 
   if (isLoading || !tenant) {
-    return <div className="text-sm text-neutral-400">Loading tenant…</div>;
+    return <div className="text-sm text-neutral-400">Loading user…</div>;
   }
 
   return (
@@ -96,7 +96,7 @@ function TenantDetail() {
           to="/platform-admin"
           className="text-xs text-neutral-400 hover:text-white inline-flex items-center gap-1"
         >
-          <ArrowLeft className="size-3" /> All tenants
+          <ArrowLeft className="size-3" /> All users
         </Link>
         <div className="mt-2 flex flex-wrap items-center gap-3">
           <div
@@ -372,7 +372,7 @@ function TenantDangerZone({ tenant }: { tenant: Tenant }) {
             qc.invalidateQueries({ queryKey: pqk.tenants });
             navigate({ to: "/platform-admin" });
           } catch (e: any) {
-            toast.error(e.message ?? "Failed to archive tenant");
+            toast.error(e.message ?? "Failed to archive user");
             throw e;
           }
         }}
@@ -1072,7 +1072,7 @@ function SuspendCard({ tenant, onSaved }: { tenant: Tenant; onSaved: () => void 
     >
       <p className="text-xs text-neutral-400">
         {suspended
-          ? "This tenant is currently SUSPENDED. Their public site shows a 'temporarily unavailable' page."
+          ? "This user is currently SUSPENDED. Their public site shows a 'temporarily unavailable' page."
           : "Suspending stops the public site immediately. Data is preserved and can be reactivated any time."}
       </p>
       <Button
@@ -1086,11 +1086,11 @@ function SuspendCard({ tenant, onSaved }: { tenant: Tenant; onSaved: () => void 
       >
         {suspended ? (
           <>
-            <Play className="size-4 mr-1" /> Reactivate tenant
+            <Play className="size-4 mr-1" /> Reactivate user
           </>
         ) : (
           <>
-            <Pause className="size-4 mr-1" /> Suspend tenant
+            <Pause className="size-4 mr-1" /> Suspend user
           </>
         )}
       </Button>

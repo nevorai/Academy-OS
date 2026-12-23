@@ -60,7 +60,7 @@ function AuditPage() {
         <Input
           value={q}
           onChange={(e) => setQ(e.target.value)}
-          placeholder="Search action, target, tenant…"
+          placeholder="Search action, target, user…"
           className="bg-neutral-950 border-white/10 text-white"
         />
         <Select value={action} onValueChange={setAction}>

@@ -43,9 +43,9 @@ function List() {
     <div className="space-y-4">
       <header className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-2xl md:text-3xl font-bold tracking-tight">Tenants</h1>
+          <h1 className="text-2xl md:text-3xl font-bold tracking-tight">Users</h1>
           <p className="text-sm text-neutral-400">
-            Click a tenant to manage branding, features, pricing and domain.
+            Click a user to manage branding, features, pricing and domain.
           </p>
         </div>
         <div className="flex items-center gap-4">
@@ -54,7 +54,7 @@ function List() {
           </div>
           <Button asChild size="sm" className="bg-white text-neutral-900 hover:bg-neutral-100">
             <Link to="/platform-admin/new">
-              <Plus className="size-4 mr-1.5" /> Onboard client
+              <Plus className="size-4 mr-1.5" /> Add user
             </Link>
           </Button>
         </div>
@@ -120,12 +120,12 @@ function List() {
               <>
                 No tenants yet.{" "}
                 <Link to="/platform-admin/new" className="underline">
-                  Onboard your first client
+                  Add your first user
                 </Link>
                 .
               </>
             ) : (
-              <>No tenants match those filters.</>
+              <>No users match those filters.</>
             )}
           </div>
         )}

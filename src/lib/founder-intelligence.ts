@@ -733,7 +733,7 @@ export function computeDailyBrief(
     });
   const highChurn = health.filter((h) => h.churn_risk === "high").length;
   if (highChurn > 0)
-    brief.push({ kind: "warning", message: `${highChurn} tenants at HIGH churn risk` });
+    brief.push({ kind: "warning", message: `${highChurn} users at HIGH churn risk` });
   if (kpis.received_this_month > 0)
     brief.push({
       kind: "positive",

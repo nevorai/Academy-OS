@@ -28,7 +28,7 @@ import { usePlatform } from "@/lib/platform-context";
 
 const nav = [
   { to: "/platform-admin", label: "Overview", icon: LayoutDashboard, exact: true },
-  { to: "/platform-admin/tenants", label: "Tenants", icon: Building2 },
+  { to: "/platform-admin/tenants", label: "Users", icon: Building2 },
   { to: "/platform-admin/founder", label: "Founder KPIs", icon: Trophy },
   { to: "/platform-admin/subscriptions", label: "Subscriptions", icon: Receipt },
   { to: "/platform-admin/usage", label: "Usage metrics", icon: BarChart3 },

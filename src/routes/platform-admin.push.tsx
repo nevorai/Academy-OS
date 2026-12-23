@@ -127,7 +127,7 @@ function PushDashboardPage() {
             <BellRing className="h-6 w-6 text-primary" /> Push Notifications
           </h1>
           <p className="text-sm text-muted-foreground">
-            Monitor device fleet, provider health, and delivery quality across all tenants.
+            Monitor device fleet, provider health, and delivery quality across all academies.
           </p>
         </div>
       </header>

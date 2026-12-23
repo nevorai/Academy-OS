@@ -222,7 +222,7 @@ function CommunicationInfrastructurePage() {
           </h1>
           <p className="text-sm text-neutral-400">
             {tab === "dashboard" 
-              ? "Platform-wide message routing. Tenants never see providers, adapters, or credentials."
+              ? "Platform-wide message routing. Users never see providers, adapters, or credentials."
               : `Configure and manage ${TABS.find(t => t.key === tab)?.label.toLowerCase()} settings.`}
           </p>
         </header>
@@ -710,7 +710,7 @@ function DeliveryTable({
           <thead className="bg-neutral-950/60 text-xs uppercase text-neutral-500">
             <tr>
               <th className="text-left p-3">Time</th>
-              <th className="text-left p-3">Tenant</th>
+              <th className="text-left p-3">User</th>
               <th className="text-left p-3">Recipient</th>
               <th className="text-left p-3">Channel</th>
               <th className="text-left p-3">Provider</th>
@@ -798,7 +798,7 @@ function CostsTab() {
       <Coins className="h-8 w-8 mx-auto text-neutral-500 mb-2" />
       <div className="text-white font-medium">Cost tracking coming soon</div>
       <div className="text-sm text-neutral-500 mt-1 max-w-md mx-auto">
-        Provider cost routing, per-tenant usage, and monthly invoicing are scaffolded and will
+        Provider cost routing, per-user usage, and monthly invoicing are scaffolded and will
         light up once real adapters (Meta, BotBiz, Twilio) are activated.
       </div>
       <div className="mt-4 flex items-center justify-center gap-3 text-xs text-neutral-500">
@@ -1228,7 +1228,7 @@ function MonitorTab({
       <div className="grid gap-4 md:grid-cols-3">
         <BreakdownCard title="Per channel" rows={monitor.byChannel} />
         <BreakdownCard title="Per provider" rows={monitor.byProvider} />
-        <BreakdownCard title="Per tenant" rows={monitor.byTenant} />
+        <BreakdownCard title="Per user" rows={monitor.byTenant} />
       </div>
     </div>
   );

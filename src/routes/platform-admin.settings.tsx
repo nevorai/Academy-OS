@@ -173,7 +173,7 @@ function SettingsPage() {
             },
             {
               label: "And also as a platform admin, also give a recovery options kind of thing for me also for if a particular academy, if I delete it by mistakenly, it should not-- data should be erased completely, and I should have archive kind of option there so I can again recover that particular academy. So by mistakenly I pause or delete or kind of happened. Also, at least I have recovered that data or again put that academy again. I don't need to create a new tenant for that. So at least I have also a safer kind of option there, right?",
-              hint: "Tenant lifecycle and data retention management",
+              hint: "User lifecycle and data retention management",
               icon: Database,
             },
             {

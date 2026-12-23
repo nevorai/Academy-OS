@@ -281,8 +281,8 @@ function Wizard() {
           .eq("id", insertedTenantId);
         toast.error(
           suspendErr
-            ? `Tenant created but owner setup failed (${msg}), and it could NOT be suspended: it may be publicly live without an owner. Suspend it from the tenant's admin page now.`
-            : `Tenant created but owner setup failed (${msg}). It has been suspended so it isn't publicly live. Retry owner creation from the tenant's admin page.`,
+            ? `User created but owner setup failed (${msg}), and it could NOT be suspended: it may be publicly live without an owner. Suspend it from the user's admin page now.`
+            : `User created but owner setup failed (${msg}). It has been suspended so it isn't publicly live. Retry owner creation from the user's admin page.`,
         );
       } else {
         toast.error(msg);
@@ -299,7 +299,7 @@ function Wizard() {
           <div className="text-xs uppercase tracking-widest text-emerald-400">Success</div>
           <h1 className="text-2xl font-bold mt-1">{biz.name} is live</h1>
           <p className="text-sm text-neutral-400 mt-1">
-            Share these links and credentials with the client.
+            Share these links and credentials with the user.
           </p>
         </div>
 
@@ -337,7 +337,7 @@ function Wizard() {
               navigate({ to: "/platform-admin/tenants/$id", params: { id: createdTenantId } })
             }
           >
-            Open tenant detail
+            Open user
           </Button>
           <Button
             variant="ghost"
@@ -356,7 +356,7 @@ function Wizard() {
   return (
     <div className="space-y-5 max-w-3xl">
       <header>
-        <h1 className="text-2xl md:text-3xl font-bold tracking-tight">Onboard new client</h1>
+        <h1 className="text-2xl md:text-3xl font-bold tracking-tight">Add user</h1>
         <p className="text-sm text-neutral-400">Six quick steps. About 30 minutes.</p>
       </header>
 
@@ -551,7 +551,7 @@ function Wizard() {
           <>
             <SectionHead
               title="Fee plans"
-              subtitle="Quick-add rows. You can edit later from the client's dashboard."
+              subtitle="Quick-add rows. You can edit later from the user's dashboard."
             />
             <div className="space-y-2">
               <Label className="text-neutral-300">Fee cycle</Label>
@@ -693,7 +693,7 @@ function Wizard() {
           <>
             <SectionHead
               title="Owner login"
-              subtitle="Create the email + temp password the client will use."
+              subtitle="Create the email + temp password the user will use."
             />
             <div className="grid gap-3 md:grid-cols-2">
               <Field
@@ -730,7 +730,7 @@ function Wizard() {
           <>
             <SectionHead
               title="Your pricing"
-              subtitle="What you charge this client. Fully editable later, with change history."
+              subtitle="What you charge this user. Fully editable later, with change history."
             />
             <div className="grid gap-3 md:grid-cols-3">
               <Field
@@ -771,7 +771,7 @@ function Wizard() {
               onClick={submitAll}
               disabled={busy}
             >
-              {busy ? "Creating…" : "Create tenant"}
+              {busy ? "Creating…" : "Add user"}
             </Button>
           )}
         </div>

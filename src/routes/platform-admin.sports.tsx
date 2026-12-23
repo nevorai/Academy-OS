@@ -63,7 +63,7 @@ function SportsPage() {
           <h1 className="text-2xl md:text-3xl font-bold tracking-tight">Supported sports</h1>
           <p className="text-sm text-neutral-400">
             Sports enabled here appear in the onboarding wizard. Disable a sport to hide it from new
-            tenants.
+            academies.
           </p>
         </div>
         <Button onClick={() => setAdding(true)} className="gap-1">

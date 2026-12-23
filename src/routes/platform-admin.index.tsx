@@ -51,7 +51,7 @@ function Overview() {
         </div>
         <Button asChild size="sm" className="bg-white text-neutral-900 hover:bg-neutral-100">
           <Link to="/platform-admin/new">
-            <Plus className="size-4 mr-1.5" /> Onboard client
+            <Plus className="size-4 mr-1.5" /> Add user
           </Link>
         </Button>
       </header>
@@ -138,7 +138,7 @@ function Overview() {
               <div className="p-8 text-center text-sm text-neutral-500">
                 No academies yet.{" "}
                 <Link to="/platform-admin/new" className="underline text-white">
-                  Onboard your first client
+                  Add your first user
                 </Link>
               </div>
             ) : (

@@ -57,7 +57,7 @@ function FounderAIPage() {
         <Kpi icon={<Wallet className="size-4" />} label="Avg cost" value={`$${(d.totalCostUsd / Math.max(d.totalRequests, 1)).toFixed(4)}`} sub={`$${d.totalCostUsd.toFixed(2)} total`} />
         <Kpi icon={<Building2 className="size-4" />} label="Active academies" value={`${d.activeAcademies}`} sub={`${d.adoptionPct}% adoption`} />
         <Kpi icon={<Users className="size-4" />} label="Active users" value={`${d.activeUsers}`} />
-        <Kpi icon={<Sparkles className="size-4" />} label="Adoption" value={`${d.adoptionPct}%`} sub="Of active tenants" />
+        <Kpi icon={<Sparkles className="size-4" />} label="Adoption" value={`${d.adoptionPct}%`} sub="Of active academies" />
       </div>
 
       <div className="grid gap-4 lg:grid-cols-2">

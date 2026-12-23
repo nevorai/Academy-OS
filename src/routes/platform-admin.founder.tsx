@@ -231,7 +231,7 @@ function HealthPanel({ health }: { health: ReturnType<typeof computeTenantHealth
       </div>
       <Card className="bg-neutral-900 border-white/10 overflow-hidden">
         <div className="p-3 border-b border-white/10 text-xs uppercase tracking-widest text-neutral-400">
-          Per-tenant health (lowest first)
+          Per-user health (lowest first)
         </div>
         <div className="divide-y divide-white/5">
           {sorted.map((h) => (
@@ -310,7 +310,7 @@ function AdoptionPanel({ adoption }: { adoption: ReturnType<typeof computeFeatur
         <table className="min-w-full text-xs text-neutral-200">
           <thead className="bg-white/5">
             <tr>
-              <th className="text-left p-2 sticky left-0 bg-neutral-900">Tenant</th>
+              <th className="text-left p-2 sticky left-0 bg-neutral-900">User</th>
               {ADOPTION_FEATURES.map((f) => (
                 <th key={f} className="p-2 text-center capitalize whitespace-nowrap">
                   {f.replace("_", " ")}
@@ -552,13 +552,13 @@ function TenantTimelinesPreview({
   snapshot: NonNullable<ReturnType<typeof computeExecutiveKpis> extends never ? never : any>;
   health: ReturnType<typeof computeTenantHealth>;
 }) {
-  // Show timelines for the top 3 lowest-health tenants (the ones needing attention).
+  // Show timelines for the top 3 lowest-health users (the ones needing attention).
   const focus = [...health].sort((a, b) => a.score - b.score).slice(0, 3);
   if (focus.length === 0) return null;
   return (
     <Card className="bg-neutral-900 border-white/10 overflow-hidden">
       <div className="p-3 border-b border-white/10 text-xs uppercase tracking-widest text-neutral-400">
-        Focus timelines — 3 lowest-health tenants
+        Focus timelines — 3 lowest-health users
       </div>
       <div className="divide-y divide-white/5">
         {focus.map((h) => {

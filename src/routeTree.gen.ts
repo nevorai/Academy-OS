@@ -117,6 +117,7 @@ import { Route as PlatformAdminFounderRouteImport } from './routes/platform-admi
 import { Route as PlatformAdminHealthRouteImport } from './routes/platform-admin.health'
 import { Route as PlatformAdminNevoraiRouteImport } from './routes/platform-admin.nevorai'
 import { Route as PlatformAdminNewRouteImport } from './routes/platform-admin.new'
+import { Route as PlatformAdminPartnersRouteImport } from './routes/platform-admin.partners'
 import { Route as PlatformAdminPaymentSettingsRouteImport } from './routes/platform-admin.payment-settings'
 import { Route as PlatformAdminPushRouteImport } from './routes/platform-admin.push'
 import { Route as PlatformAdminSearchRouteImport } from './routes/platform-admin.search'
@@ -714,6 +715,11 @@ const PlatformAdminNewRoute = PlatformAdminNewRouteImport.update({
   path: '/new',
   getParentRoute: () => PlatformAdminRoute,
 } as any)
+const PlatformAdminPartnersRoute = PlatformAdminPartnersRouteImport.update({
+  id: '/partners',
+  path: '/partners',
+  getParentRoute: () => PlatformAdminRoute,
+} as any)
 const PlatformAdminPaymentSettingsRoute =
   PlatformAdminPaymentSettingsRouteImport.update({
     id: '/payment-settings',
@@ -1083,6 +1089,7 @@ export interface FileRoutesByFullPath {
   '/platform-admin/health': typeof PlatformAdminHealthRoute
   '/platform-admin/nevorai': typeof PlatformAdminNevoraiRoute
   '/platform-admin/new': typeof PlatformAdminNewRoute
+  '/platform-admin/partners': typeof PlatformAdminPartnersRoute
   '/platform-admin/payment-settings': typeof PlatformAdminPaymentSettingsRoute
   '/platform-admin/push': typeof PlatformAdminPushRoute
   '/platform-admin/search': typeof PlatformAdminSearchRoute
@@ -1236,6 +1243,7 @@ export interface FileRoutesByTo {
   '/platform-admin/health': typeof PlatformAdminHealthRoute
   '/platform-admin/nevorai': typeof PlatformAdminNevoraiRoute
   '/platform-admin/new': typeof PlatformAdminNewRoute
+  '/platform-admin/partners': typeof PlatformAdminPartnersRoute
   '/platform-admin/payment-settings': typeof PlatformAdminPaymentSettingsRoute
   '/platform-admin/push': typeof PlatformAdminPushRoute
   '/platform-admin/search': typeof PlatformAdminSearchRoute
@@ -1396,6 +1404,7 @@ export interface FileRoutesById {
   '/platform-admin/health': typeof PlatformAdminHealthRoute
   '/platform-admin/nevorai': typeof PlatformAdminNevoraiRoute
   '/platform-admin/new': typeof PlatformAdminNewRoute
+  '/platform-admin/partners': typeof PlatformAdminPartnersRoute
   '/platform-admin/payment-settings': typeof PlatformAdminPaymentSettingsRoute
   '/platform-admin/push': typeof PlatformAdminPushRoute
   '/platform-admin/search': typeof PlatformAdminSearchRoute
@@ -1557,6 +1566,7 @@ export interface FileRouteTypes {
     | '/platform-admin/health'
     | '/platform-admin/nevorai'
     | '/platform-admin/new'
+    | '/platform-admin/partners'
     | '/platform-admin/payment-settings'
     | '/platform-admin/push'
     | '/platform-admin/search'
@@ -1710,6 +1720,7 @@ export interface FileRouteTypes {
     | '/platform-admin/health'
     | '/platform-admin/nevorai'
     | '/platform-admin/new'
+    | '/platform-admin/partners'
     | '/platform-admin/payment-settings'
     | '/platform-admin/push'
     | '/platform-admin/search'
@@ -1869,6 +1880,7 @@ export interface FileRouteTypes {
     | '/platform-admin/health'
     | '/platform-admin/nevorai'
     | '/platform-admin/new'
+    | '/platform-admin/partners'
     | '/platform-admin/payment-settings'
     | '/platform-admin/push'
     | '/platform-admin/search'
@@ -2745,6 +2757,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PlatformAdminNewRouteImport
       parentRoute: typeof PlatformAdminRoute
     }
+    '/platform-admin/partners': {
+      id: '/platform-admin/partners'
+      path: '/partners'
+      fullPath: '/platform-admin/partners'
+      preLoaderRoute: typeof PlatformAdminPartnersRouteImport
+      parentRoute: typeof PlatformAdminRoute
+    }
     '/platform-admin/payment-settings': {
       id: '/platform-admin/payment-settings'
       path: '/payment-settings'
@@ -3323,6 +3342,7 @@ interface PlatformAdminRouteChildren {
   PlatformAdminHealthRoute: typeof PlatformAdminHealthRoute
   PlatformAdminNevoraiRoute: typeof PlatformAdminNevoraiRoute
   PlatformAdminNewRoute: typeof PlatformAdminNewRoute
+  PlatformAdminPartnersRoute: typeof PlatformAdminPartnersRoute
   PlatformAdminPaymentSettingsRoute: typeof PlatformAdminPaymentSettingsRoute
   PlatformAdminPushRoute: typeof PlatformAdminPushRoute
   PlatformAdminSearchRoute: typeof PlatformAdminSearchRoute
@@ -3344,6 +3364,7 @@ const PlatformAdminRouteChildren: PlatformAdminRouteChildren = {
   PlatformAdminHealthRoute: PlatformAdminHealthRoute,
   PlatformAdminNevoraiRoute: PlatformAdminNevoraiRoute,
   PlatformAdminNewRoute: PlatformAdminNewRoute,
+  PlatformAdminPartnersRoute: PlatformAdminPartnersRoute,
   PlatformAdminPaymentSettingsRoute: PlatformAdminPaymentSettingsRoute,
   PlatformAdminPushRoute: PlatformAdminPushRoute,
   PlatformAdminSearchRoute: PlatformAdminSearchRoute,

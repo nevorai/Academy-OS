@@ -5,6 +5,7 @@ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import {
   LayoutDashboard,
   Building2,
+  Handshake,
   Plus,
   Receipt,
   LogOut,
@@ -29,6 +30,7 @@ import { usePlatform } from "@/lib/platform-context";
 const nav = [
   { to: "/platform-admin", label: "Overview", icon: LayoutDashboard, exact: true },
   { to: "/platform-admin/tenants", label: "Users", icon: Building2 },
+  { to: "/platform-admin/partners", label: "Partners", icon: Handshake },
   { to: "/platform-admin/founder", label: "Founder KPIs", icon: Trophy },
   { to: "/platform-admin/subscriptions", label: "Subscriptions", icon: Receipt },
   { to: "/platform-admin/usage", label: "Usage metrics", icon: BarChart3 },
